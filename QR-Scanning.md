@@ -1,4 +1,5 @@
-# This PWA will be able to scan QR from the requested website if this app was not installed on the same device the website requested from.
+# PWA scanning QR!
+**This PWA will be able to scan QR from the requested website if this app was not installed on the same device the website requested from.**
 
 We will be using this plugin from [CodeSandbox](https://codesandbox.io/s/qr-code-scanner-ilrm9?file=/src/qrCodeScanner.js) <br>
 It has a bunch of callbacks, we will try to get what we wanted from it.
