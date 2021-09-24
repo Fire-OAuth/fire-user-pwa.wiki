@@ -1,6 +1,6 @@
 # Welcome to the fire-user-pwa wiki!
 
-# This PWA will be one of the core part of the authentication.
+**This PWA will be one of the core part of the authentication.**
 
 ## Things which will happen during the auth
 - Gets the session Id from the requested website
