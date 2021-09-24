@@ -1,0 +1,16 @@
+# Welcome to the fire-user-pwa wiki!
+
+# This PWA will be one of the core part of the authentication.
+
+## Things which will happen during the auth
+- Gets the session Id from the requested website
+- Sends to the Fire Servers
+- Gets the Token ID
+- Joins a socket room 
+- Sends tokenId to the requested website through sockets
+
+## Others things to do with the PWA
+- Sign up / Login
+- All (transactions) authentication history are stored locally in the Indexed DB
+- Click QR button to scan the code from the website
+- Sync the transactions between multiple devices
