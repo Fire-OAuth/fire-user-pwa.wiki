@@ -22,3 +22,5 @@
 ## Tech Used
 - React template using CRA
 - But, we will use basic html with jQuery instead of React
+
+## For the Front end of the landing page we will use this [Site](https://flatfile.com/) as the design.
